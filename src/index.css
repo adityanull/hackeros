@@ -1,0 +1,10 @@
+/* Optional: Hacker-style font from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Share Tech Mono", monospace;
+}
